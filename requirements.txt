@@ -1,0 +1,12 @@
+# Dependencies used by the notebooks; not a fully locked environment.
+# Excel engine selection depends on the source files' actual format.
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+factor_analyzer
+pingouin==0.5.5
+openpyxl
+xlrd
+jupyterlab
