@@ -2,7 +2,13 @@
 
 Exploratory academic work in Python on socioeconomic, health and social indicators across EU countries and age groups. The notebooks explore missing data, correlations, dimensionality reduction and factor analysis.
 
-> The repository retains its historical name, `parking-garage-occupancy-original`. The Python notebooks currently committed here analyse EU indicators, rather than parking occupancy.
+> **Repository organisation:** two independent projects are currently mixed in this repository. `MultivariateProject.ipynb` and `MultivariateProjectv2.ipynb` belong to the Python Multivariate Project. `report_AML.html` belongs to the separate Parking Garage project in R. They are not versions of the same project.
+
+## Current Multivariate Project
+
+The current work compares EU countries across the **young**, **middle-aged** and **old** groups using **`dataset_2.xlt`**, as confirmed by the author. The notebooks committed here still refer to the earlier four-file input setup documented below; they do not yet represent the current single-dataset workflow.
+
+The separate R project is available at [parking-occupancy-prediction](https://github.com/rodrigodacunhaconceicao/parking-occupancy-prediction).
 
 ## Repository contents
 
@@ -10,7 +16,7 @@ Exploratory academic work in Python on socioeconomic, health and social indicato
 | --- | --- |
 | [MultivariateProject.ipynb](MultivariateProject.ipynb) | First notebook version |
 | [MultivariateProjectv2.ipynb](MultivariateProjectv2.ipynb) | Second notebook version, including KNN imputation and factor analysis |
-| [report_AML.html](report_AML.html) | Existing HTML report; download and open locally to read it |
+| [report_AML.html](report_AML.html) | Parking Garage occupancy report in R — belongs to the separate parking project |
 
 ## Methods explored in the second notebook
 
@@ -23,7 +29,7 @@ Exploratory academic work in Python on socioeconomic, health and social indicato
 - Factor loadings, communalities and residual correlation diagnostics.
 - Varimax and quartimax rotations.
 
-## Getting started
+## Running the earlier multivariate notebooks
 
 Use Python with Jupyter, or open the second notebook in [Google Colab](https://colab.research.google.com/github/rodrigodacunhaconceicao/parking-garage-occupancy-original/blob/main/MultivariateProjectv2.ipynb).
 
@@ -47,7 +53,7 @@ dataset_50_65.xlt
 dataset_65plus.xlt
 ```
 
-These files are **not included** in the repository. Obtain the original project datasets before running the analysis. The Excel reader engine must match the actual format of these files.
+These earlier input files are **not included** in the repository. They belong to the older notebook workflow; the current Multivariate Project uses `dataset_2.xlt`. The Excel reader engine must match the actual format of these files.
 
 ## Reproducibility notes
 
